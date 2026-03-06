@@ -1,0 +1,71 @@
+{
+  "HIGH_VIBRATION": {
+    "failure_type": "HIGH_VIBRATION",
+    "checklist": [
+      "Isolate turbine from grid before ascending",
+      "Verify rotor is fully stopped (< 0.5 RPM)",
+      "Lock rotor hub with mechanical lock pin",
+      "Check vibration sensor connections before disassembly",
+      "Inspect main bearing for scoring or pitting",
+      "Measure bearing clearance with feeler gauge",
+      "Torque all bolts to specification after reassembly",
+      "Run 15-minute test cycle, monitor vibration < 70Hz"
+    ],
+    "required_ppe": [
+      "Full body harness",
+      "Hard hat",
+      "Safety glasses",
+      "Anti-vibration gloves"
+    ],
+    "required_parts": [
+      "BRG-6320-C3",
+      "BRG-6322-C3",
+      "GREASE-HT",
+      "TORQUE-WRENCH-500NM"
+    ]
+  },
+  "OVERHEATING": {
+    "failure_type": "OVERHEATING",
+    "checklist": [
+      "Allow 30-min cooldown before entering nacelle",
+      "Check cooling system fluid level",
+      "Inspect heat exchanger for blockage",
+      "Test thermal fuse continuity",
+      "Verify cooling fan operation (all blades intact)",
+      "Flush and replace coolant if discolored",
+      "Monitor temperature for 1 hour post-repair"
+    ],
+    "required_ppe": [
+      "Heat-resistant gloves",
+      "Face shield",
+      "Cooling vest"
+    ],
+    "required_parts": [
+      "COOLANT-WT-20L",
+      "HEAT-EXCHANGER-KIT",
+      "THERMAL-FUSE-SET"
+    ]
+  },
+  "BEARING_WEAR": {
+    "failure_type": "BEARING_WEAR",
+    "checklist": [
+      "Perform acoustic emission test to confirm bearing wear",
+      "Document wear pattern before removal",
+      "Use hydraulic press for bearing extraction (never hammer)",
+      "Clean bearing housing with solvent before installation",
+      "Apply correct grease quantity (see manual Appendix C)",
+      "Install new bearing with correct orientation",
+      "Verify axial play is within spec (0.05\u20130.15mm)"
+    ],
+    "required_ppe": [
+      "Safety glasses",
+      "Anti-vibration gloves",
+      "Steel-toed boots"
+    ],
+    "required_parts": [
+      "BRG-6320-C3",
+      "GREASE-HT",
+      "HYDRAULIC-PRESS-TON"
+    ]
+  }
+}
